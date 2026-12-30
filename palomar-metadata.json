@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "title": "Disproof of MathOverflow 21003 (No Polynomial Bijection Q^2 -> Q)",
+  "repository": "Magicalliuning/mathoverflow-21003-lean",
+  "license": "MIT",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "upstream_dependencies": [
+    {
+      "name": "Arithmetic",
+      "repository": "lsernau/abc-lean",
+      "rev": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+      "license": "MIT",
+      "declaration": "Theorems.not_bijective_eval_rat",
+      "independent_verification": "https://math.mit.edu/~drew/abc-lean/"
+    }
+  ],
+  "target": {
+    "source": "google-deepmind/formal-conjectures",
+    "file": "FormalConjectures/Mathoverflow/21003.lean",
+    "declaration": "Mathoverflow21003.mathoverflow_21003 (disproved)",
+    "msc": ["12E05", "14G05", "11G35"]
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_tokens_checked": {
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "custom_axioms": 0
+  },
+  "notes": "Unconditional Lean v4.36.0 disproof directly importing lsernau/abc-lean's Theorems.not_bijective_eval_rat."
+}

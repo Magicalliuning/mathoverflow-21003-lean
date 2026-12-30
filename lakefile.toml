@@ -1,0 +1,19 @@
+name = "Mathoverflow21003"
+defaultTargets = ["Mathoverflow21003", "Audit"]
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Arithmetic"
+git = "https://github.com/lsernau/abc-lean"
+rev = "6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+
+[[lean_lib]]
+name = "Mathoverflow21003"
+
+[[lean_lib]]
+name = "Audit"

@@ -1,0 +1,34 @@
+version: 1
+project:
+  name: "Disproof of MathOverflow 21003: No Polynomial Bijection Q^2 -> Q"
+  description: >-
+    Unconditional Lean 4 (v4.36.0) disproof of Mathoverflow21003.mathoverflow_21003
+    from google-deepmind/formal-conjectures, proving that no polynomial f in Q[X, Y]
+    induces a bijection Q^2 -> Q. Directly bridges lsernau/abc-lean's MIT-verified
+    theorem Theorems.not_bijective_eval_rat (Bresciani's deduction from Bombieri-Lang).
+  license: MIT
+authors:
+  - name: "Magicalliuning"
+    github: "Magicalliuning"
+classification:
+  arxiv:
+    - math.NT
+    - math.AG
+  msc2020:
+    - "12E05"
+    - "14G05"
+    - "11G35"
+sources:
+  - title: "A higher dimensional Hilbert irreducibility theorem"
+    authors:
+      - name: "Giulio Bresciani"
+    identifier: "https://mathoverflow.net/questions/21003"
+    relationship: background
+related_formalizations:
+  - name: "lsernau/abc-lean"
+    url: "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+    relationship: builds-on
+automation:
+  methods:
+    - ai-assisted
+  notes: "Lean 4.36.0 unconditional proof verified with zero sorry and standard axioms."
